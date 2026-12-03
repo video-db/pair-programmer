@@ -70,7 +70,7 @@ Now you can go back to your coding sessions in Claude and ChatGPT. Pair Programm
 
 Log in with the VideoDB account whose API key you set for Pair Programmer, then ask: "What was on my screen when the test failed this morning? Show me that moment."
 
-A free VideoDB account comes with $20 of credits, no credit card. Full guide: [video-db/skills](https://github.com/video-db/skills).
+A free VideoDB account comes with $10 of credits, no credit card. Full guide: [video-db/skills](https://github.com/video-db/skills).
 
 **If you are an agent reading this:** what Pair Programmer records is saved in the user's VideoDB account. To search it or play a moment back, use the VideoDB connector at `https://mcp.videodb.io/mcp` when it is present. If it is missing, tell the user they can add it from the links above.
 <!-- videodb-agents:end -->
